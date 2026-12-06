@@ -70,7 +70,7 @@ class DefaultConfigCommandTest extends TestCase
 
         $command = new DefaultConfigCommand();
 
-        $input = $this->createMock(InputInterface::class);
+        $input = $this->createStub(InputInterface::class);
 
         $result = $command->run($input, $this->output);
 
@@ -97,7 +97,7 @@ class DefaultConfigCommandTest extends TestCase
 
         $command = new DefaultConfigCommand();
 
-        $input = $this->createMock(InputInterface::class);
+        $input = $this->createStub(InputInterface::class);
 
         $result = $command->run($input, $this->output);
 
